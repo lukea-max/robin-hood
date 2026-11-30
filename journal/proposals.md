@@ -364,3 +364,4 @@ Status values: PLACED · FILLED · SKIPPED · EXPIRED · CANCELLED · (approve m
 | — | 2026-11-27 13:46 | SCAN | — | — | — | — | — | NO TRADE | Market closed (early close 13:00 ET). No positions/orders; all cash $187.74. No-op run. |
 | — | 2026-11-27 14:46 | SCAN | — | — | — | — | — | NO TRADE | Market closed (early close 13:00 ET). No positions/orders; all cash $187.74. No-op run. |
 | — | 2026-11-30 08:47 | SCAN | — | — | — | — | — | NO TRADE | Pre-open. ⚠️ Account ••••0570 (now nicknamed "MCP") still shows $0 cash / $0 buying power (was $187.74 Fri). No positions or orders. Trading suspended until Luke confirms what happened. IONQ re-check: pre-mkt $25.14 < 20d ~$28 / 50d ~$34, FAIL. SPY pre-mkt $730.45 (+0.3%), < 20d/50d. |
+| — | 2026-11-30 09:47 | SCAN | — | — | — | — | — | NO TRADE | Account ••••0570 still $0 cash / $0 buying power; trading on hold until Luke confirms. SPY $732.68 (+0.6%) < 20d/50d. COHR $240.98 (+7.7%) still < 50d ~$252. No orders. |
