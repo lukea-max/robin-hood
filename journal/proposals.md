@@ -370,3 +370,4 @@ Status values: PLACED · FILLED · SKIPPED · EXPIRED · CANCELLED · (approve m
 | — | 2026-11-30 12:45 | SCAN | — | — | — | — | — | NO TRADE | Account ••••0570 still $0 cash / $0 buying power; trading on hold until Luke confirms. No orders. |
 | — | 2026-11-30 13:46 | SCAN | — | — | — | — | — | NO TRADE | Account ••••0570 still $0 cash / $0 buying power; trading on hold until Luke confirms. No orders. |
 | — | 2026-11-30 14:45 | SCAN | — | — | — | — | — | NO TRADE | Account ••••0570 still $0 cash / $0 buying power; trading on hold until Luke confirms. No orders. Last buy-eligible run today. |
+| — | 2026-12-01 08:47 | SCAN | — | — | — | — | — | NO TRADE | Pre-open. Account ••••0570 still $0 cash / $0 buying power; trading on hold until Luke confirms. IONQ re-check: pre-mkt $26.80 < 20d ~$28 / 50d ~$34, FAIL. SPY pre-mkt $735.96 (+0.4%) < 20d/50d. COHR pre-mkt $251.25 (+3.5%), right at its ~$252 50d. |
