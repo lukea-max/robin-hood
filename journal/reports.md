@@ -651,3 +651,6 @@ Sleeve $200.00 → $199.63 at close (−$0.37). 1 buy (IONQ 1 @ $42.7861, stop $
   - 🌙 Scorecard: 6 trades to date, 1 W / 5 L, realized −$2.22; no trades since 11/5.
   - 🌙 Market: third up day, led by semis. SPY $739.29 (+0.9%; at its ~$740 20d, < 50d ~$758), QQQ +1.7%, COHR $268.22 (+10.5%), AMD $463.95 (+8.5%), IONQ +6.8%, MRVL +6.4%, AVGO +6.3%, NVDA +2.9%. Cause not checked. COHR is above both MAs; the others are reclaiming their 20d. A funded account would have had its first candidates in weeks (subject to catalyst, volume and gap checks).
   - 🌙 Tomorrow (Wed 12/2): still no trading until Luke answers about the account. Pending for Luke: account $0 / sleeve capital, DST trigger fix, volume rule, stops, options test, DJT/sleeve-cash reconciliation.
+
+## 2026-12-02 (Wed)
+- 09:05 PRE-MARKET (ran 08:06 ET; DST offset): ⚠️ Account ••••0570 ("MCP") still $0.00 value / cash / buying power (3rd day; Fri $187.74). No reply from Luke; trading on hold. No positions, orders or alerts. Official Tue 12/1 closes: SPY $739.05, QQQ $670.01, COHR $265.86, AMD $463.70, NVDA $156.42 (adj.), AVGO $341.86, MRVL $153.67, IONQ $27.89. Pre-market (08:06 ET) semis giving back part of Tuesday: MRVL $143.00 (−6.9%), COHR $254.64 (−4.2%), IONQ −3.7%, AMD −3.1%, NVDA −1.7%, AVGO −1.7%, QQQ −0.7%, SPY $738.85 (flat; at its ~$740 20d, < 50d ~$758). Cause not checked.
