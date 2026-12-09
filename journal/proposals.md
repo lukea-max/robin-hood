@@ -418,3 +418,4 @@ Status values: PLACED · FILLED · SKIPPED · EXPIRED · CANCELLED · (approve m
 | — | 2026-12-09 11:45 | SCAN | — | — | — | — | — | NO TRADE | Account ••••0570 still $0 cash / $0 buying power (8th trading day); trading on hold until Luke confirms. SPY $724.23 (flat), < 20d/50d. No orders. |
 | — | 2026-12-09 12:45 | SCAN | — | — | — | — | — | NO TRADE | Account ••••0570 still $0 cash / $0 buying power (8th trading day); trading on hold until Luke confirms. SPY $723.21 (−0.2%), < 20d/50d. No orders. |
 | — | 2026-12-09 13:45 | SCAN | — | — | — | — | — | NO TRADE | Account ••••0570 still $0 cash / $0 buying power (8th trading day); trading on hold until Luke confirms. SPY $723.33 (−0.1%), < 20d/50d. No orders. |
+| — | 2026-12-09 14:45 | SCAN | — | — | — | — | — | NO TRADE | Account ••••0570 still $0 cash / $0 buying power (8th trading day); trading on hold until Luke confirms. SPY $720.15 (−0.6%), < 20d/50d. No orders. Last buy-eligible run today. |
