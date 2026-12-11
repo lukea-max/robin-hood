@@ -737,5 +737,5 @@ Sleeve $200.00 → $199.63 at close (−$0.37). 1 buy (IONQ 1 @ $42.7861, stop $
   - 🌙 ⚠️ Account ••••0570 ("MCP") $0.00 for a 10th full trading day (Fri 11/27: $187.74). No reply from Luke; sleeve capital left at S = $200 in journal/positions.md; trading on hold.
   - 🌙 Trades today: none. 7 cycles (08:46–14:46), all NO TRADE (account $0); no orders, no alerts fired. Nothing held over the weekend.
   - 🌙 Scorecard: 6 trades to date, 1 W / 5 L, realized −$2.22; no trades since 11/5.
-  - 🌙 Market: rebound after Thursday's selloff, faded into the afternoon. AVGO $347.38 (+7.7%), COHR $250.21 (+4.6%), NVDA $127.83 (+1.8%), AMD +1.7%, MRVL +1.2%, QQQ +1.1%, SPY $705.56 (+0.3%; well below 20d ~$740 and 50d ~$758); IONQ $28.77 (−4.2%) the laggard. Week: SPY down sharply. Cause not checked.
+  - 🌙 Market: rebound after Thursday's selloff, faded into the afternoon. AVGO $347.38 (+7.7%), COHR $250.21 (+4.6%), NVDA $127.83 (+1.8%), AMD +1.7%, MRVL +1.2%, QQQ +1.1%, SPY $705.56 (+0.3%; well below 20d ~$740 and 50d ~$758); IONQ $28.77 (−4.2%) the laggard. Cause not checked.
   - 🌙 Monday (12/14): no trading until Luke answers. Even with cash, SPY far below its 50d → half size, max 1 buy/day. Pending for Luke: account $0 / sleeve capital, DST trigger fix, volume rule, stops, options test, DJT/sleeve-cash reconciliation.
