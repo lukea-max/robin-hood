@@ -750,3 +750,6 @@ Sleeve $200.00 → $199.63 at close (−$0.37). 1 buy (IONQ 1 @ $42.7861, stop $
   - 🌙 Scorecard: 6 trades to date, 1 W / 5 L, realized −$2.22; no trades since 11/5.
   - 🌙 Market: early chip bounce faded into a mild down day. MRVL $151.71 (+1.9%), COHR +0.9%, AVGO $351.95 (+0.3%); IONQ −0.6%, SPY $700.60 (−0.7%; well below 20d ~$740 and 50d ~$758), QQQ −0.7%, NVDA $125.53 (−1.6%), AMD $413.10 (−1.7%). Cause not checked.
   - 🌙 Tomorrow (Tue 12/15): no trading until Luke answers. Even with cash, SPY far below its 50d → half size, max 1 buy/day. Pending for Luke: account $0 / sleeve capital, DST trigger fix, volume rule, stops, options test, DJT/sleeve-cash reconciliation.
+
+## 2026-12-15 (Tue)
+- 09:05 PRE-MARKET (ran 08:05 ET; DST offset): ⚠️ Account ••••0570 ("MCP") still $0.00 value / cash / buying power (12th trading day; Fri 11/27 $187.74). No reply from Luke; trading on hold. No positions, orders or alerts. Official Mon 12/14 closes (late selloff after our 15:15 snapshot): SPY $697.43 (−1.1%), QQQ $631.80, AMD $408.50, AVGO $348.12, COHR $252.12, MRVL $147.51, NVDA $123.62, IONQ $28.40. Pre-market (08:05 ET) bouncing: COHR $258.99 (+2.7%), MRVL +2.4%, AVGO +2.3%, AMD +1.6%, QQQ +1.1%, SPY $703.62 (+0.9%; far below 20d ~$740 and 50d ~$758), NVDA +0.7%, IONQ +0.4%. Cause not checked.
